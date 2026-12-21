@@ -86,6 +86,7 @@ Success rate with a 95% Wilson interval. Evals use the default seed, so the 50-e
 | Mine, published config + EMA, EMA weights      | 50k steps               | 500           | 52.2% (261/500) | 47.8 to 56.5 | 0.935          |
 | Mine, published config + EMA, EMA weights      | 50k steps               | 50            | 50.0% (25/50)   | 36.6 to 63.4 | 0.937          |
 | Mine, published config + EMA, raw weights      | 50k steps               | 50            | 48.0% (24/50)   | 34.8 to 61.5 | 0.910          |
+| Mine, published config + EMA, raw weights      | 50k steps               | 500           | 52.8% (264/500) | 48.4 to 57.1 | 0.930          |
 
 The model card reports 65.4% over 500 episodes for the published policy ([model card](https://huggingface.co/lerobot/diffusion_pusht)), measured when the card was written, not with 0.7.0. In-training evals are separate 50-episode samples and can differ by a few episodes from standalone evals of the same checkpoint. The 2-episode gap between the in-training 50k eval (54.0%) and the standalone eval of the same checkpoint (50.0%) is well within the noise at n=50.
 

@@ -1,0 +1,6 @@
+models/
+outputs/
+stage0_results/my_policy_*/
+stage0_results/train_eval_videos_*/
+*.safetensors
+.DS_Store
